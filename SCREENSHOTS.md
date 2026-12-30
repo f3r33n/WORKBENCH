@@ -59,3 +59,14 @@ A look at WORKBENCH's interface, tool categories, and built-in functionality.
 
 ### Settings and appearance
 
+**Appearance and Explore Workbench**
+
+<img width="1843" height="1009" alt="settings_01" src="https://github.com/user-attachments/assets/ad0adb10-9c63-4066-921e-a3e41c8f3e4a" />
+
+*Manage dark/light mode and zoom of the extension*
+
+**Support & Feedback**
+
+<img width="1845" height="1005" alt="settings_02" src="https://github.com/user-attachments/assets/73fb8d23-ad5b-4fc9-929e-dcad120d14ff" />
+
+*Help improve WORKBENCH or show your support*
