@@ -1,0 +1,115 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in WORKBENCH.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem with WORKBENCH.
+        Please provide enough information to help reproduce and investigate the issue.
+
+        Do not include passwords, private files, personal information, or other sensitive data.
+
+  - type: input
+    id: version
+    attributes:
+      label: WORKBENCH version
+      description: Which version are you using?
+      placeholder: "e.g. 0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: "e.g. Microsoft Edge 153"
+    validations:
+      required: true
+
+  - type: input
+    id: operating_system
+    attributes:
+      label: Operating system
+      placeholder: "e.g. Windows 11, Linux Mint"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - CSV tools
+        - JSON tools
+        - Text tools
+        - Developer tools
+        - Calculators
+        - Date and time tools
+        - Quick utilities
+        - Password generator
+        - Settings and appearance
+        - Extension sidebar
+        - Installation or startup
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Clearly explain what went wrong.
+      placeholder: Describe the issue...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the problem.
+      placeholder: |
+        1. Open WORKBENCH.
+        2. Navigate to...
+        3. Enter...
+        4. Observe the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Add screenshots or relevant error messages, if available.
+      placeholder: You can attach images or paste relevant error details here.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for existing issues describing the same problem.
+          required: true
+        - label: I have removed personal or sensitive information from this report.
+          required: true
