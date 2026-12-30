@@ -410,11 +410,13 @@ The repository will be updated with release information, installation instructio
 
 ## License
 
-The project's licensing terms are being finalized.
+WORKBENCH is distributed under a proprietary source-viewing licence.
 
-The applicable license and reuse conditions will be published in the repository's `LICENSE` file.
+The source code is publicly available for inspection, but copying, modification, redistribution and commercial use require prior written permission, subject to the applicable licence terms.
 
-Until then, no additional permission to reuse, modify or redistribute the source code is granted.
+See [LICENSE](./LICENSE) for details.
+
+Third-party dependencies remain subject to their respective licences.
 
 ---
 
