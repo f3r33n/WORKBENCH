@@ -1,0 +1,46 @@
+
+# Dependencies
+node_modules/
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+.output/
+.wxt/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+
+# Logs and temporary files
+*.log
+*.log.*
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and local workspace files
+.vscode/
+.idea/
+
+# Local backups
+*.backup
+*.local
+
+# Local testing package
+WORKBENCH-TEST.zip

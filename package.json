@@ -1,0 +1,43 @@
+{
+  "name": "workbench-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WORKBENCH — A privacy-focused productivity toolkit for Microsoft Edge. Work with CSV and JSON files, transform text and data, generate secure passwords, and use developer tools, converters, and calculators — all directly in your browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "zip:edge": "wxt zip -b edge",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@hyperjump/json-schema": "^1.18.1",
+    "jsonpath-plus": "^11.3.0",
+    "lucide-react": "^1.89.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/papaparse": "^5.5.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "globals": "^17.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^4.0.0",
+    "wxt": "^0.21.5"
+  }
+}
